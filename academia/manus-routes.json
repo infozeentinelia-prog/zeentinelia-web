@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "path": "/", "title": "ZEENACADEMIA" },
+    { "path": "/mantenimiento-piscinas", "title": "Mantenimiento de Piscinas y Instal·lacions Aquàtiques" },
+    { "path": "/ecosistema", "title": "Cinc corrents, una missió" },
+    { "path": "/aviso-legal", "title": "Avís legal" },
+    { "path": "/privacitat", "title": "Política de privacitat" },
+    { "path": "/cookies", "title": "Política de cookies" }
+  ]
+}
